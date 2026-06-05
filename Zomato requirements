@@ -1,0 +1,16 @@
+Zomato Requirements
+Functional requirements
+->Signup/login
+->Search restaurants and check menu
+->Add food to cart
+->Order the selected food
+->Payment methods
+->Tracking order
+->Receiving delivery
+
+Non functional requirements
+->24/7 availability
+->secure payment methods
+
+
+
